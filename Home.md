@@ -1,3 +1,5 @@
+We will be updating the documentation soon!
+
 ## How to install the Training App (for system administrators).
 
 * Log in to DHIS2 with your administrator credentials.
