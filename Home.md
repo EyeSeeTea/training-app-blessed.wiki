@@ -1,4 +1,6 @@
-We will be updating the documentation soon!
+> ⚠️ **Repository Archived.** This repository is no longer maintained. To ensure you have the latest features and support, please use our updated version here: https://github.com/EyeSeeTea/training-app 
+> And don't miss out on latest developments and DHIS2 news! Follow us on [Linkedin](https://www.linkedin.com/company/eyeseetea/) and the [DHIS2 Community of Practice](https://community.dhis2.org/u/eyeseetea/activity). 
+
 
 ## How to install the Training App (for system administrators).
 
